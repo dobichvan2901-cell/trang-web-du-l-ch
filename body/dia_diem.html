@@ -61,6 +61,54 @@
 				border: 10px solid white;
 				border-radius: 50%;
 			}
+			.hoi-an-section {
+    position: relative;
+    width: 100%;
+    min-height: 600px; /* Điều chỉnh chiều cao này bằng với chiều cao ảnh nền của bạn */
+    background-image: url('duong-dan-anh-nen-cua-ban.jpg'); /* Ảnh nền có khung trắng */
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+/* Định vị bức ảnh vào đúng khung trắng bên trái */
+.photo-box {
+    position: absolute;
+    top: 23%;          /* Căn chỉnh khoảng cách từ mép trên xuống */
+    left: 2%;          /* Căn chỉnh khoảng cách từ mép trái vào */
+    width: 34%;        /* Chiều rộng của khung trắng */
+    height: 55%;       /* Chiều cao của khung trắng */
+    transform: rotate(-4deg); /* Xoay nghiêng nhẹ cho khớp với viền khung trắng */
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Giúp ảnh tự lấp đầy khung mà không bị méo */
+}
+
+/* Định vị nội dung chữ nằm ở bên phải */
+.content-box {
+    position: absolute;
+    top: 38%;          /* Nằm phía dưới ảnh tròn trên cùng */
+    left: 42%;         /* Bắt đầu từ bên phải khung ảnh */
+    width: 50%;        /* Độ rộng vùng chứa chữ */
+    color: #3b2818;    /* Màu chữ nâu trầm cho hợp tông nền vàng */
+    font-family: 'Times New Roman', serif;
+}
+
+.content-box h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.content-box p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+}
             
 			
 			
@@ -106,27 +154,22 @@
 </head>
 
 <body>
+<div class="hoi-an-section">
+    <!-- Khung chứa hình ảnh nằm đè lên khung trắng bên trái -->
+    <div class="photo-box">
+        <img src="duong-dan-anh-hoi-an.jpg" alt="Phố cổ Hội An">
+    </div>
 
-<center>
-    <h1>KHÁM PHÁ DU LỊCH HỘI AN</h1>
-    <h3>Những địa điểm nổi tiếng không nên bỏ lỡ</h3>
-    <hr>
-</center>
-
-<h2>1. Giới thiệu</h2>
-
-<p>
-    Hội An là một thành phố nổi tiếng với vẻ đẹp cổ kính,
-    những ngôi nhà màu vàng, con phố nhỏ và những chiếc
-    đèn lồng rực rỡ. Nơi đây có nhiều địa điểm du lịch
-    hấp dẫn, thu hút đông đảo du khách trong và ngoài nước.
-</p>
-
-<center>
-    <img src="images/hoian.jpg" width="600" height="300">
-</center>
-
-<hr>
+    <!-- Khung chứa nội dung nằm ở khoảng trống bên phải -->
+    <div class="content-box">
+        <h2>1. Giới thiệu</h2>
+        <p>
+            Hội An là một thành phố nổi tiếng với vẻ đẹp cổ kính, những ngôi nhà màu vàng, 
+            con phố nhỏ và những chiếc đèn lồng rực rỡ. Nơi đây có nhiều địa điểm du lịch 
+            hấp dẫn, thu hút đông đảo du khách trong và ngoài nước.
+        </p>
+    </div>
+</div>
 
 <h2>2. Những địa điểm nổi tiếng ở Hội An</h2>
 
