@@ -1,320 +1,289 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="utf-8">
-		<title>Địa điểm</title>
-		<style>
-			.nen {
-				position: relative;
-				background-image: url("images/ảnh nền 1.PNG");
-				background-size: cover;
-				background-position: center;
-				height: 1000px;
-			}
-			.nen h1 {
-				position: absolute;
-				top: 100px;
-				left: 100px;
-				font-size: 80px;
-				color: 	#F8E8BD;
-			}
-			.nen p {
-				position: absolute;
-				top: 5px;
-				right: 30px;
-				font-size: 20px;
-				font-size: 24px;
-			}
-			a {
-			text-decoration: none;
-			}
-			html {
-				scroll-behavior: smooth;
-			}
-			.nen img {
-				position: absolute;
-				top: 20px;
-				right: 400px;
-				width: 400px;
-				transform: rotate(-15deg);
-				height: 350px;
-				border: 10px solid white;
-				border-radius: 50%;
-			}
-			.anh3 img {
-				position: absolute;
-				top: 60px;
-				right: 60px;
-				width: 400px;
-				transform: rotate(10deg);
-				height: 350px;
-				border: 10px solid white;
-				border-radius: 50%;
-			}
-			.anh4 img {
-				position: absolute;
-				top: 250px;
-				right: 250px;
-				width: 400px;
-				transform: rotate(-5deg);
-				height: 350px;
-				border: 10px solid white;
-				border-radius: 50%;
-			}
-			.hoi-an-section {
-    position: relative;
-    width: 100%;
-    min-height: 600px; /* Điều chỉnh chiều cao này bằng với chiều cao ảnh nền của bạn */
-    background-image: url('duong-dan-anh-nen-cua-ban.jpg'); /* Ảnh nền có khung trắng */
-    background-size: cover;
-    background-position: center;
-    overflow: hidden;
-}
-
-/* Định vị bức ảnh vào đúng khung trắng bên trái */
-.photo-box {
-    position: absolute;
-    top: 23%;          /* Căn chỉnh khoảng cách từ mép trên xuống */
-    left: 2%;          /* Căn chỉnh khoảng cách từ mép trái vào */
-    width: 34%;        /* Chiều rộng của khung trắng */
-    height: 55%;       /* Chiều cao của khung trắng */
-    transform: rotate(-4deg); /* Xoay nghiêng nhẹ cho khớp với viền khung trắng */
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-}
-
-.photo-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover; /* Giúp ảnh tự lấp đầy khung mà không bị méo */
-}
-
-/* Định vị nội dung chữ nằm ở bên phải */
-.content-box {
-    position: absolute;
-    top: 38%;          /* Nằm phía dưới ảnh tròn trên cùng */
-    left: 42%;         /* Bắt đầu từ bên phải khung ảnh */
-    width: 50%;        /* Độ rộng vùng chứa chữ */
-    color: #3b2818;    /* Màu chữ nâu trầm cho hợp tông nền vàng */
-    font-family: 'Times New Roman', serif;
-}
-
-.content-box h2 {
-    font-size: 28px;
-    margin-bottom: 12px;
-}
-
-.content-box p {
-    font-size: 18px;
-    line-height: 1.6;
-    text-align: justify;
-}
-		
-		</style>
-	</head>
-	<body bgcolor= #FFF2D5>
-		<div class="nen">
-			<h1 style="font-family:Dancing Script">ĐỊA ĐIỂM</h1>
-			<p id="Dau_trang">🏠<a href = "../index.html">Về trang chủ</a></p>
-			<img src="images/diadiem1.PNG">
-			
-			
-		</div>
-		
-		<div class="anh3">
-			<img src="images/diadiem2.PNG">
-		</div>
-		<div class="anh4">
-			<img src="images/diadiem3.PNG">
-		</div>
-		
-			
-		</div>
-		
-		<table width="100%">
-			<tr>
-				<td>
-					<p align="left"><a href="index.html"><button>❮</button></a></p>
-		
-				<td>
-					<p align="right"><a href="am_thuc.html"><button>❯</button></a></p>
-			</tr>
-		</table>
-		<p align="center" style="font-size: 24px"><a href="#Dau_trang">Về đầu trang</a></p>
-        
-<!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <title>Địa điểm du lịch Hội An</title>
+	<meta charset="utf-8">
+	<title>Địa điểm</title>
+	<style>
+		.nen {
+			position: relative;
+			background-image: url("images/ảnh nền 1.PNG");
+			background-size: cover;
+			background-position: center;
+			height: 1000px;
+		}
+		.nen h1 {
+			position: absolute;
+			top: 100px;
+			left: 100px;
+			font-size: 80px;
+			color: #F8E8BD;
+		}
+		.nen p {
+			position: absolute;
+			top: 5px;
+			right: 30px;
+			font-size: 24px;
+		}
+		a {
+			text-decoration: none;
+		}
+		html {
+			scroll-behavior: smooth;
+		}
+		.nen img {
+			position: absolute;
+			top: 20px;
+			right: 400px;
+			width: 400px;
+			transform: rotate(-15deg);
+			height: 350px;
+			border: 10px solid white;
+			border-radius: 50%;
+		}
+		.anh3 img {
+			position: absolute;
+			top: 60px;
+			right: 60px;
+			width: 400px;
+			transform: rotate(10deg);
+			height: 350px;
+			border: 10px solid white;
+			border-radius: 50%;
+		}
+		.anh4 img {
+			position: absolute;
+			top: 250px;
+			right: 250px;
+			width: 400px;
+			transform: rotate(-5deg);
+			height: 350px;
+			border: 10px solid white;
+			border-radius: 50%;
+		}
+
+		/* Định vị bức ảnh vào đúng khung trắng bên trái */
+		.photo-box {
+			position: absolute;
+			bottom: 70px;
+			left: 2%;
+			width: 34%;
+			height: 360px;
+			transform: rotate(-4deg);
+			overflow: hidden;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+		}
+
+		.photo-box img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			position: static;
+			transform: none;
+			border: none;
+			border-radius: 0;
+		}
+
+		/* Định vị nội dung chữ nằm ở bên phải */
+		.content-box {
+			position: absolute;
+			bottom: 90px;
+			left: 42%;
+			width: 50%;
+			color: #3b2818;
+			font-family: 'Times New Roman', serif;
+		}
+
+		.content-box h2 {
+			font-size: 28px;
+			margin-bottom: 12px;
+		}
+
+		.content-box p {
+			position: static;
+			font-size: 18px;
+			line-height: 1.6;
+			text-align: justify;
+		}
+	</style>
 </head>
+<body bgcolor="#FFF2D5">
+	<div class="nen">
+		<h1 style="font-family:Dancing Script">ĐỊA ĐIỂM</h1>
+		<p id="Dau_trang">🏠<a href="../index.html">Về trang chủ</a></p>
+		<img src="images/diadiem1.PNG">
 
-<body>
+		<div class="photo-box">
+			<img src="images/pho-co-hoi-an.jpg" alt="Phố cổ Hội An">
+		</div>
 
+		<div class="content-box">
+			<h2>1. Giới thiệu</h2>
+			<p>
+				Hội An là một thành phố nổi tiếng với vẻ đẹp cổ kính, những ngôi nhà màu vàng, 
+				con phố nhỏ và những chiếc đèn lồng rực rỡ. Nơi đây có nhiều địa điểm du lịch 
+				hấp dẫn, thu hút đông đảo du khách trong và ngoài nước.
+			</p>
+		</div>
+	</div>
 
-<h2>2. Những địa điểm nổi tiếng ở Hội An</h2>
+	<div class="anh3">
+		<img src="images/diadiem2.PNG">
+	</div>
+	<div class="anh4">
+		<img src="images/diadiem3.PNG">
+	</div>
 
-<h3>2.1. Phố cổ Hội An</h3>
+	<table width="100%">
+		<tr>
+			<td>
+				<p align="left"><a href="index.html"><button>❮</button></a></p>
+			</td>
+			<td>
+				<p align="right"><a href="am_thuc.html"><button>❯</button></a></p>
+			</td>
+		</tr>
+	</table>
+	<p align="center" style="font-size: 24px"><a href="#Dau_trang">Về đầu trang</a></p>
 
-<center>
-    <img src="images/phoco.jpg" width="500" height="300">
-</center>
+	<h2>2. Những địa điểm nổi tiếng ở Hội An</h2>
 
-<p>
-    Phố cổ Hội An nổi bật với những ngôi nhà cổ màu vàng,
-    mái ngói rêu phong và những con đường mang đậm nét
-    kiến trúc truyền thống.
-</p>
+	<h3>2.1. Phố cổ Hội An</h3>
+	<center>
+		<img src="images/phoco.jpg" width="500" height="300">
+	</center>
+	<p>
+		Phố cổ Hội An nổi bật với những ngôi nhà cổ màu vàng,
+		mái ngói rêu phong và những con đường mang đậm nét
+		kiến trúc truyền thống.
+	</p>
 
-<h3>2.2. Chùa Cầu</h3>
+	<h3>2.2. Chùa Cầu</h3>
+	<center>
+		<img src="images/chua-cau.jpg" width="500" height="300">
+	</center>
+	<p>
+		Chùa Cầu là công trình kiến trúc độc đáo, được xem
+		là một trong những biểu tượng nổi tiếng của Hội An.
+	</p>
 
-<center>
-    <img src="images/chua-cau.jpg" width="500" height="300">
-</center>
+	<h3>2.3. Hội quán Phúc Kiến</h3>
+	<center>
+		<img src="images/hoiquan.jpg" width="500" height="300">
+	</center>
+	<p>
+		Hội quán Phúc Kiến gây ấn tượng với kiến trúc Trung Hoa,
+		những họa tiết trang trí tinh xảo và không gian cổ kính.
+	</p>
 
-<p>
-    Chùa Cầu là công trình kiến trúc độc đáo, được xem
-    là một trong những biểu tượng nổi tiếng của Hội An.
-</p>
+	<h3>2.4. Nhà cổ Tấn Ký</h3>
+	<center>
+		<img src="images/nhacotan-ky.jpg" width="500" height="300">
+	</center>
+	<p>
+		Nhà cổ Tấn Ký có lịch sử hơn 200 năm, lưu giữ nhiều
+		nét kiến trúc truyền thống và giá trị văn hóa đặc sắc.
+	</p>
 
-<h3>2.3. Hội quán Phúc Kiến</h3>
+	<h3>2.5. Chợ Hội An</h3>
+	<center>
+		<img src="images/chohoian.jpg" width="500" height="300">
+	</center>
+	<p>
+		Chợ Hội An là nơi du khách có thể mua sắm,
+		thưởng thức các món ăn đặc sản và tìm hiểu
+		đời sống của người dân địa phương.
+	</p>
 
-<center>
-    <img src="images/hoiquan.jpg" width="500" height="300">
-</center>
+	<h3>2.6. Rừng dừa Bảy Mẫu</h3>
+	<center>
+		<img src="images/rungdua.jpg" width="500" height="300">
+	</center>
+	<p>
+		Rừng dừa Bảy Mẫu là địa điểm du lịch sinh thái
+		nổi tiếng với những hàng dừa xanh và hoạt động
+		trải nghiệm thuyền thúng.
+	</p>
 
-<p>
-    Hội quán Phúc Kiến gây ấn tượng với kiến trúc Trung Hoa,
-    những họa tiết trang trí tinh xảo và không gian cổ kính.
-</p>
+	<h3>2.7. Biển An Bàng</h3>
+	<center>
+		<img src="images/anbang.jpg" width="500" height="300">
+	</center>
+	<p>
+		Biển An Bàng sở hữu bãi cát trắng, làn nước trong xanh
+		và khung cảnh thiên nhiên yên bình.
+	</p>
 
-<h3>2.4. Nhà cổ Tấn Ký</h3>
+	<h3>2.8. Đảo Ký Ức Hội An</h3>
+	<center>
+		<img src="images/kyuc.jpg" width="500" height="300">
+	</center>
+	<p>
+		Đây là địa điểm tổ chức các chương trình biểu diễn
+		nghệ thuật thực cảnh, tái hiện lịch sử và văn hóa Hội An.
+	</p>
 
-<center>
-    <img src="images/nhacotan-ky.jpg" width="500" height="300">
-</center>
+	<h3>2.9. Làng rau Trà Quế</h3>
+	<center>
+		<img src="images/traque.jpg" width="500" height="300">
+	</center>
+	<p>
+		Làng rau Trà Quế nổi tiếng với nghề trồng rau truyền thống,
+		những khu vườn xanh mát và không khí trong lành.
+	</p>
 
-<p>
-    Nhà cổ Tấn Ký có lịch sử hơn 200 năm, lưu giữ nhiều
-    nét kiến trúc truyền thống và giá trị văn hóa đặc sắc.
-</p>
+	<hr>
 
-<h3>2.5. Chợ Hội An</h3>
+	<h2>3. Một số địa điểm nên ghé thăm</h2>
 
-<center>
-    <img src="images/chohoian.jpg" width="500" height="300">
-</center>
+	<table border="1" cellpadding="10">
+		<tr>
+			<th>STT</th>
+			<th>Địa điểm</th>
+			<th>Điểm nổi bật</th>
+		</tr>
+		<tr>
+			<td>1</td>
+			<td>Phố cổ Hội An</td>
+			<td>Kiến trúc cổ kính</td>
+		</tr>
+		<tr>
+			<td>2</td>
+			<td>Chùa Cầu</td>
+			<td>Công trình kiến trúc độc đáo</td>
+		</tr>
+		<tr>
+			<td>3</td>
+			<td>Hội quán Phúc Kiến</td>
+			<td>Kiến trúc Trung Hoa</td>
+		</tr>
+		<tr>
+			<td>4</td>
+			<td>Rừng dừa Bảy Mẫu</td>
+			<td>Du lịch sinh thái</td>
+		</tr>
+		<tr>
+			<td>5</td>
+			<td>Biển An Bàng</td>
+			<td>Cảnh biển đẹp</td>
+		</tr>
+	</table>
 
-<p>
-    Chợ Hội An là nơi du khách có thể mua sắm,
-    thưởng thức các món ăn đặc sản và tìm hiểu
-    đời sống của người dân địa phương.
-</p>
+	<hr>
 
-<h3>2.6. Rừng dừa Bảy Mẫu</h3>
+	<h2>4. Kết luận</h2>
 
-<center>
-    <img src="images/rungdua.jpg" width="500" height="300">
-</center>
+	<p>
+		Hội An không chỉ sở hữu những công trình kiến trúc cổ
+		mà còn có cảnh quan thiên nhiên và văn hóa đặc sắc.
+		Đây là điểm đến lý tưởng dành cho những ai yêu thích
+		khám phá và trải nghiệm du lịch.
+	</p>
 
-<p>
-    Rừng dừa Bảy Mẫu là địa điểm du lịch sinh thái
-    nổi tiếng với những hàng dừa xanh và hoạt động
-    trải nghiệm thuyền thúng.
-</p>
-
-<h3>2.7. Biển An Bàng</h3>
-
-<center>
-    <img src="images/anbang.jpg" width="500" height="300">
-</center>
-
-<p>
-    Biển An Bàng sở hữu bãi cát trắng, làn nước trong xanh
-    và khung cảnh thiên nhiên yên bình.
-</p>
-
-<h3>2.8. Đảo Ký Ức Hội An</h3>
-
-<center>
-    <img src="images/kyuc.jpg" width="500" height="300">
-</center>
-
-<p>
-    Đây là địa điểm tổ chức các chương trình biểu diễn
-    nghệ thuật thực cảnh, tái hiện lịch sử và văn hóa Hội An.
-</p>
-
-<h3>2.9. Làng rau Trà Quế</h3>
-
-<center>
-    <img src="images/traque.jpg" width="500" height="300">
-</center>
-
-<p>
-    Làng rau Trà Quế nổi tiếng với nghề trồng rau truyền thống,
-    những khu vườn xanh mát và không khí trong lành.
-</p>
-
-<hr>
-
-<h2>3. Một số địa điểm nên ghé thăm</h2>
-
-<table border="1" cellpadding="10">
-    <tr>
-        <th>STT</th>
-        <th>Địa điểm</th>
-        <th>Điểm nổi bật</th>
-    </tr>
-
-    <tr>
-        <td>1</td>
-        <td>Phố cổ Hội An</td>
-        <td>Kiến trúc cổ kính</td>
-    </tr>
-
-    <tr>
-        <td>2</td>
-        <td>Chùa Cầu</td>
-        <td>Công trình kiến trúc độc đáo</td>
-    </tr>
-
-    <tr>
-        <td>3</td>
-        <td>Hội quán Phúc Kiến</td>
-        <td>Kiến trúc Trung Hoa</td>
-    </tr>
-
-    <tr>
-        <td>4</td>
-        <td>Rừng dừa Bảy Mẫu</td>
-        <td>Du lịch sinh thái</td>
-    </tr>
-
-    <tr>
-        <td>5</td>
-        <td>Biển An Bàng</td>
-        <td>Cảnh biển đẹp</td>
-    </tr>
-</table>
-
-<hr>
-
-<h2>4. Kết luận</h2>
-
-<p>
-    Hội An không chỉ sở hữu những công trình kiến trúc cổ
-    mà còn có cảnh quan thiên nhiên và văn hóa đặc sắc.
-    Đây là điểm đến lý tưởng dành cho những ai yêu thích
-    khám phá và trải nghiệm du lịch.
-</p>
-
-<center>
-    <h3>HẸN GẶP BẠN TẠI HỘI AN!</h3>
-    <a href="index.html">Quay về trang chủ</a>
-    <br><br>
-    <a href="#top">Quay lên đầu trang</a>
-</center>
-
+	<center>
+		<h3>HẸN GẶP BẠN TẠI HỘI AN!</h3>
+		<a href="index.html">Quay về trang chủ</a>
+		<br><br>
+		<a href="#top">Quay lên đầu trang</a>
+	</center>
 </body>
 </html>
