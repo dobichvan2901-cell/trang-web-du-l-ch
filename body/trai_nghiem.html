@@ -35,6 +35,28 @@
 	border-collapse: collapse;
 	background-color: #FFF9EB;
 }
+.nen .anh-o-trai {
+	position: absolute;
+	top: 530px;            /* Chỉnh lên/xuống cho khớp khung kem bên trái */
+	left: 2%;              /* Chỉnh trái/phải cho nằm gọn trong khung */
+	width: 39%;            /* Độ rộng ảnh vừa khung */
+	height: 350px;         /* Chiều cao khung ảnh */
+	object-fit: cover;
+	border-radius: 6px;
+	transform: rotate(-3deg); /* Nghiêng nhẹ theo khung nền (đổi thành 0deg nếu muốn thẳng) */
+}
+
+.nen .noi-dung-phai {
+	position: absolute;
+	top: 560px;            /* Nằm ngay dưới vệt cọ vàng bên phải */
+	right: 5%;
+	width: 48%;            /* Chiếm nửa bên phải */
+	text-align: left;
+	margin: 0;
+	font-size: 21px;
+	line-height: 1.65;
+	color: #5A2D16;
+}
 .o-anh {
 	width: 50%;             
 	border: 0px ;
@@ -73,17 +95,21 @@
 	
 	<body bgcolor="#FFF2D5">
 		<div class="nen">
-			<h1>NHỮNG TRẢI NGHIỆM HẤP DẪN</h1>
-			<p id="Dau_trang">🏠<a href = "../index.html">Về trang chủ</a></p>
-			
-		</div>
+	<p id="Dau_trang">🏠 <a href="../index.html">Về trang chủ</a></p>
+	<h1>NHỮNG TRẢI NGHIỆM HẤP DẪN</h1>
 
-		<div class="nen p">
-		<p class="nen .mo-dau">
-			Không chỉ lưu giữ nét trầm mặc của những mái ngói rêu phong và dãy nhà cổ tường vàng, Hội An còn níu chân du khách bởi nhịp sống bình yên và vô vàn hoạt động giàu bản sắc. 
-			Từ dạo bước dưới ánh đèn lồng lung linh, thả hoa đăng trên sông Hoài cho đến khám phá làng nghề truyền thống và rừng dừa sông nước, mỗi trải nghiệm tại phố Hội đều mang đến những ký ức khó quên.
-		</p>
-	        </div>
+	<!-- Ảnh nằm gọn trong ô trống bên trái -->
+	<img class="anh-o-trai" src="images/trainghiemhoian.jpg" alt="Trải nghiệm Hội An">
+
+	<!-- Nội dung tổng quát nằm bên phải -->
+	<p class="noi-dung-phai">
+		Không chỉ lưu giữ nét trầm mặc của những mái ngói rêu phong và dãy nhà cổ tường vàng, Hội An còn níu chân du
+		khách bởi nhịp sống bình yên và vô vàn hoạt động giàu bản sắc. Từ dạo bước dưới ánh đèn lồng lung linh, thả hoa đăng
+		trên sông Hoài cho đến khám phá làng nghề truyền thống và rừng dừa sông nước, mỗi trải nghiệm tại phố Hội đều
+		mang đến những ký ức khó quên.
+	</p>
+</div>
+	
 		
 		
 	
@@ -112,7 +138,16 @@
 				<p>
 					Trải nghiệm ngồi thuyền thúng len lỏi giữa rặng dừa nước xanh mát khi tham gia Bay Mau Coconut Forest Tour,
 					xem múa thúng và khám phá nét sinh hoạt sông nước địa phương.
-				</p>
+				</p> <!-- Khung chứa hình ảnh nằm đè lên khung trắng bên trái -->
+    <div class="photo-box">
+        <img src="pho-co-hoi-an.jpg" alt="Phố cổ Hội An">
+    </div>
+
+    <!-- Khung chứa nội dung nằm ở khoảng trống bên phải -->
+    <div class="content-box">
+        <h2>1. Giới thiệu</h2>
+        <p>
+            Hội An là một thành phố nổi
 
 			<table class="bang-trai-nghiem">
 					<tr>
