@@ -1,429 +1,280 @@
 <!DOCTYPE html>
-<html lang="vi">
+
+<html>
+
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Địa điểm</title>
-	<!-- Google Fonts hỗ trợ tiếng Việt đẹp -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
-	<style>
-		/* ====== PHẦN GỐC CỦA BẠN (GIỮ NGUYÊN) ====== */
-		* {
-			box-sizing: border-box;
-		}
-		html {
-			scroll-behavior: smooth;
-		}
-		body {
-			margin: 0;
-			background-color: #FFF2D5;
-			color: #2d2620;
-			font-family: 'Be Vietnam Pro', sans-serif;
-		}
-		.nen {
-			position: relative;
-			background-image: url("images/anhnen1.PNG");
-			background-size: cover;
-			background-position: center;
-			height: 1000px;
-		}
-		.nen h1 {
-			position: absolute;
-			top: 100px;
-			left: 100px;
-			font-size: 80px;
-			color: #F8E8BD;
-			font-family: 'Dancing Script', cursive;
-		}
-		.nen p {
-			position: absolute;
-			top: 5px;
-			right: 30px;
-			font-size: 24px;
-		}
-		a {
-			text-decoration: none;
-		}
-		.nen img {
-			position: absolute;
-			top: 20px;
-			right: 400px;
-			width: 400px;
-			transform: rotate(-15deg);
-			height: 350px;
-			border: 10px solid white;
-			border-radius: 50%;
-		}
-		.anh3 img {
-			position: absolute;
-			top: 60px;
-			right: 60px;
-			width: 400px;
-			transform: rotate(10deg);
-			height: 350px;
-			border: 10px solid white;
-			border-radius: 50%;
-		}
-		.anh4 img {
-			position: absolute;
-			top: 250px;
-			right: 250px;
-			width: 400px;
-			transform: rotate(-5deg);
-			height: 350px;
-			border: 10px solid white;
-			border-radius: 50%;
-		}
 
-		/* Định vị bức ảnh vào đúng khung trắng bên trái */
-		.photo-box {
-			position: absolute;
-			bottom: 70px;
-			left: 2%;
-			width: 34%;
-			height: 360px;
-			transform: rotate(-10deg);
-			overflow: hidden;
-			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-		}
-		.photo-box img {
-			width: 100%;
-			height: 100%;
-			object-fit: cover;
-			position: static;
-			transform: none;
-			border: none;
-			border-radius: 0;
-		}
+<meta charset="utf-8">
 
-		/* Định vị nội dung chữ nằm ở bên phải */
-		.content-box {
-			position: absolute;
-			bottom: 90px;
-			left: 42%;
-			width: 50%;
-			color: #3b2818;
-			font-family: 'Times New Roman', serif;
-		}
-		.content-box h2 {
-			font-size: 28px;
-			margin-bottom: 12px;
-		}
-		.content-box p {
-			position: static;
-			font-size: 18px;
-			line-height: 1.6;
-			text-align: justify;
-		}
+<title>Địa điểm</title>
 
-		/* Thanh nút chuyển trang ở trên */
-		.nav-controls {
-			max-width: 1080px;
-			margin: 24px auto 0;
-			padding: 0 20px;
-			display: flex;
-			align-items: center;
-			justify-content: space-between;
-		}
-		.nav-btn {
-			display: inline-flex;
-			align-items: center;
-			justify-content: center;
-			width: 46px;
-			height: 46px;
-			border-radius: 50%;
-			border: 1px solid #e2cfa9;
-			background: #fff;
-			color: #a34a28;
-			font-size: 20px;
-			cursor: pointer;
-			box-shadow: 0 4px 12px rgba(74, 52, 28, 0.1);
-			transition: all 0.25s ease;
-		}
-		.nav-btn:hover {
-			background: #a34a28;
-			color: #fff;
-			transform: translateY(-2px);
-		}
-		.back-top-link {
-			font-size: 16px;
-			font-weight: 600;
-			color: #a34a28;
-			padding: 8px 18px;
-			border-radius: 999px;
-			background: rgba(255, 255, 255, 0.75);
-			border: 1px solid #ead9bd;
-			transition: all 0.25s ease;
-		}
-		.back-top-link:hover {
-			background: #fff;
-			box-shadow: 0 4px 12px rgba(74, 52, 28, 0.1);
-		}
+<style>
 
-		/* ====== PHẦN GIAO DIỆN MỚI ĐẸP MẮT (MỤC 2 → 4) ====== */
-		:root {
-			--card-bg: #ffffff;
-			--accent-gold: #c98a2c;
-			--accent-terracotta: #a34a28;
-			--text-main: #2d2620;
-			--text-muted: #5c534a;
-			--border-soft: #eadfce;
-		}
+.nen {
 
-		.modern-section {
-			max-width: 1080px;
-			margin: 0 auto;
-			padding: 40px 20px 60px;
-		}
+position: relative;
 
-		.section-header {
-			text-align: center;
-			margin: 30px 0 42px;
-		}
-		.section-badge {
-			display: inline-block;
-			font-size: 0.78rem;
-			font-weight: 600;
-			letter-spacing: 0.14em;
-			text-transform: uppercase;
-			color: var(--accent-terracotta);
-			background: rgba(163, 74, 40, 0.1);
-			padding: 6px 16px;
-			border-radius: 999px;
-			margin-bottom: 12px;
-		}
-		.section-header h2 {
-			font-family: 'Playfair Display', serif;
-			font-size: clamp(1.9rem, 3.2vw, 2.5rem);
-			color: var(--text-main);
-			margin: 0;
-		}
-		.section-header h2::after {
-			content: "";
-			display: block;
-			width: 68px;
-			height: 3px;
-			background: linear-gradient(90deg, var(--accent-gold), var(--accent-terracotta));
-			margin: 14px auto 0;
-			border-radius: 2px;
-		}
+background-image: url("images/ảnh nền 1.PNG");
 
-		/* Card địa điểm so le trái - phải */
-		.place-card {
-			display: grid;
-			grid-template-columns: 1.05fr 1fr;
-			gap: 36px;
-			align-items: center;
-			background: var(--card-bg);
-			border: 1px solid var(--border-soft);
-			border-radius: 24px;
-			padding: 32px;
-			margin-bottom: 32px;
-			box-shadow: 0 18px 42px rgba(74, 52, 28, 0.08);
-			transition: transform 0.3s ease, box-shadow 0.3s ease;
-		}
-		.place-card:hover {
-			transform: translateY(-4px);
-			box-shadow: 0 24px 52px rgba(74, 52, 28, 0.13);
-		}
-		.place-card.reverse .place-image-wrapper {
-			order: -1;
-		}
+background-size: cover;
 
-		.index-label {
-			display: inline-block;
-			font-size: 0.8rem;
-			font-weight: 600;
-			color: var(--accent-gold);
-			letter-spacing: 0.08em;
-			text-transform: uppercase;
-			margin-bottom: 6px;
-		}
-		.place-content h3 {
-			font-family: 'Playfair Display', serif;
-			font-size: 1.85rem;
-			color: var(--accent-terracotta);
-			margin: 0 0 14px;
-			line-height: 1.3;
-		}
-		.place-content p {
-			color: var(--text-muted);
-			font-size: 0.98rem;
-			line-height: 1.75;
-			text-align: justify;
-			margin: 0 0 14px;
-		}
-		.place-content p:last-of-type {
-			margin-bottom: 18px;
-		}
+background-position: center;
 
-		.highlights {
-			display: flex;
-			flex-wrap: wrap;
-			gap: 8px;
-		}
-		.highlight-tag {
-			font-size: 0.82rem;
-			font-weight: 500;
-			color: var(--text-main);
-			background-color: #faf3e6;
-			border: 1px solid #ead9bd;
-			padding: 6px 14px;
-			border-radius: 999px;
-		}
+height: 1000px;
 
-		.place-image-wrapper {
-			position: relative;
-			border-radius: 18px;
-			overflow: hidden;
-			box-shadow: 0 12px 26px rgba(45, 38, 32, 0.16);
-			aspect-ratio: 4 / 3;
-		}
-		.place-image-wrapper img {
-			width: 100%;
-			height: 100%;
-			object-fit: cover;
-			display: block;
-			transition: transform 0.6s ease;
-		}
-		.place-card:hover .place-image-wrapper img {
-			transform: scale(1.05);
-		}
-		.image-caption {
-			position: absolute;
-			bottom: 0;
-			left: 0;
-			right: 0;
-			padding: 26px 16px 12px;
-			background: linear-gradient(to top, rgba(25, 18, 12, 0.78), transparent);
-			color: #fff;
-			font-size: 0.86rem;
-			font-style: italic;
-			font-family: 'Playfair Display', serif;
-		}
+}
 
-		/* Bảng tổng hợp mục 3 */
-		.table-card {
-			background: var(--card-bg);
-			border: 1px solid var(--border-soft);
-			border-radius: 20px;
-			overflow: hidden;
-			box-shadow: 0 14px 36px rgba(74, 52, 28, 0.08);
-		}
-		.styled-table {
-			width: 100%;
-			border-collapse: collapse;
-			font-size: 0.98rem;
-		}
-		.styled-table thead {
-			background: linear-gradient(90deg, #a34a28, #c98a2c);
-			color: #fff;
-		}
-		.styled-table th,
-		.styled-table td {
-			padding: 16px 22px;
-			text-align: left;
-		}
-		.styled-table th:first-child,
-		.styled-table td:first-child {
-			text-align: center;
-			width: 80px;
-			font-weight: 600;
-		}
-		.styled-table tbody tr {
-			border-bottom: 1px solid #f0e6d5;
-			transition: background-color 0.2s ease;
-		}
-		.styled-table tbody tr:last-child {
-			border-bottom: none;
-		}
-		.styled-table tbody tr:hover {
-			background-color: #fbf4e6;
-		}
+.nen h1 {
 
-		/* Mục 4 Kết luận & Footer */
-		.conclusion-card {
-			background: linear-gradient(135deg, #fffaf0 0%, #f9ebd2 100%);
-			border: 1px solid #e7d1aa;
-			border-radius: 24px;
-			padding: 40px 32px;
-			text-align: center;
-			box-shadow: 0 14px 34px rgba(74, 52, 28, 0.08);
-		}
-		.conclusion-card p {
-			max-width: 720px;
-			margin: 0 auto 28px;
-			font-size: 1.05rem;
-			line-height: 1.8;
-			color: #4a3d31;
-		}
-		.conclusion-card h3 {
-			font-family: 'Playfair Display', serif;
-			font-size: 1.8rem;
-			color: var(--accent-terracotta);
-			margin: 0 0 24px;
-			letter-spacing: 0.03em;
-		}
-		.footer-actions {
-			display: flex;
-			justify-content: center;
-			flex-wrap: wrap;
-			gap: 14px;
-		}
-		.btn-primary,
-		.btn-secondary {
-			padding: 12px 26px;
-			border-radius: 999px;
-			font-weight: 600;
-			font-size: 0.95rem;
-			transition: all 0.25s ease;
-		}
-		.btn-primary {
-			background: var(--accent-terracotta);
-			color: #fff;
-			box-shadow: 0 6px 16px rgba(163, 74, 40, 0.28);
-		}
-		.btn-primary:hover {
-			background: #873a1d;
-			transform: translateY(-2px);
-		}
-		.btn-secondary {
-			background: #fff;
-			color: var(--accent-terracotta);
-			border: 1px solid #e0c79f;
-		}
-		.btn-secondary:hover {
-			background: #fdf6e9;
-			transform: translateY(-2px);
-		}
+position: absolute;
 
-		/* Responsive cho điện thoại */
-		@media (max-width: 820px) {
-			.place-card {
-				grid-template-columns: 1fr;
-				padding: 22px;
-				gap: 20px;
-			}
-			.place-image-wrapper,
-			.place-card.reverse .place-image-wrapper {
-				order: -1;
-			}
-			.place-content p {
-				text-align: left;
-			}
-		}
-	</style>
+top: 100px;
+
+left: 100px;
+
+font-size: 80px;
+
+color: #F8E8BD;
+
+}
+
+.nen p {
+
+position: absolute;
+
+top: 5px;
+
+right: 30px;
+
+font-size: 20px;
+
+font-size: 24px;
+
+}
+
+a {
+
+text-decoration: none;
+
+}
+
+html {
+
+scroll-behavior: smooth;
+
+}
+
+.nen img {
+
+position: absolute;
+
+top: 20px;
+
+right: 400px;
+
+width: 400px;
+
+transform: rotate(-15deg);
+
+height: 350px;
+
+border: 10px solid white;
+
+border-radius: 50%;
+
+}
+
+.anh3 img {
+
+position: absolute;
+
+top: 60px;
+
+right: 60px;
+
+width: 400px;
+
+transform: rotate(10deg);
+
+height: 350px;
+
+border: 10px solid white;
+
+border-radius: 50%;
+
+}
+
+.anh4 img {
+
+position: absolute;
+
+top: 250px;
+
+right: 250px;
+
+width: 400px;
+
+transform: rotate(-5deg);
+
+height: 350px;
+
+border: 10px solid white;
+
+border-radius: 50%;
+
+}
+
+.hoi-an-section {
+
+position: relative;
+
+width: 100%;
+
+min-height: 600px; /* Điều chỉnh chiều cao này bằng với chiều cao ảnh nền của bạn */
+
+background-image: url('duong-dan-anh-nen-cua-ban.jpg'); /* Ảnh nền có khung trắng */
+
+background-size: cover;
+
+background-position: center;
+
+overflow: hidden;
+
+}
+
+
+
+/* Định vị bức ảnh vào đúng khung trắng bên trái */
+
+.photo-box {
+
+position: absolute;
+
+top: 23%; /* Căn chỉnh khoảng cách từ mép trên xuống */
+
+left: 2%; /* Căn chỉnh khoảng cách từ mép trái vào */
+
+width: 34%; /* Chiều rộng của khung trắng */
+
+height: 55%; /* Chiều cao của khung trắng */
+
+transform: rotate(-4deg); /* Xoay nghiêng nhẹ cho khớp với viền khung trắng */
+
+overflow: hidden;
+
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+}
+
+
+
+.photo-box img {
+
+width: 100%;
+
+height: 100%;
+
+object-fit: cover; /* Giúp ảnh tự lấp đầy khung mà không bị méo */
+
+}
+
+
+
+/* Định vị nội dung chữ nằm ở bên phải */
+
+.content-box {
+
+position: absolute;
+
+top: 38%; /* Nằm phía dưới ảnh tròn trên cùng */
+
+left: 42%; /* Bắt đầu từ bên phải khung ảnh */
+
+width: 50%; /* Độ rộng vùng chứa chữ */
+
+color: #3b2818; /* Màu chữ nâu trầm cho hợp tông nền vàng */
+
+font-family: 'Times New Roman', serif;
+
+}
+
+
+
+.content-box h2 {
+
+font-size: 28px;
+
+margin-bottom: 12px;
+
+}
+
+
+
+.content-box p {
+
+font-size: 18px;
+
+line-height: 1.6;
+
+text-align: justify;
+
+}
+
+
+</style>
+
 </head>
-<body>
-	<div id="top"></div>
 
-	<!-- ====== PHẦN ĐẦU TRANG GỐC ====== -->
-	<div class="nen">
-		<h1>ĐỊA ĐIỂM</h1>
-		<p id="Dau_trang">🏠<a href="../index.html">Về trang chủ</a></p>
-		<img src="images/diadiem1.PNG" alt="Hội An 1">
+<body bgcolor= #FFF2D5>
+
+<div class="nen">
+
+<h1 style="font-family:Dancing Script">ĐỊA ĐIỂM</h1>
+
+<p id="Dau_trang">🏠<a href = "../index.html">Về trang chủ</a></p>
+
+<img src="images/diadiem1.PNG">
+
+
+
+</div>
+
+
+<div class="anh3">
+
+<img src="images/diadiem2.PNG">
+
+</div>
+
+<div class="anh4">
+
+<img src="images/diadiem3.PNG">
+
+</div>
+
+
+
+</div>
+
+
+<table width="100%">
+
+<tr>
+
+<td>
+
+<p align="left"><a href="index.html"><button>❮</button></a></p>
+
+
+<td>
+
+<p align="right"><a href="am_thuc.html"><button>❯</button></a></p>
+
+</tr>
+
+</table>
+
+<p align="center" style="font-size: 24px"><a href="#Dau_trang">Về đầu trang</a></p>
 
 		<div class="photo-box">
 			<img src="images/pho-co-hoi-an.jpg" alt="Phố cổ Hội An">
@@ -443,13 +294,6 @@
 				luôn thu hút đông đảo du khách trong và ngoài nước ghé thăm.
 			</p>
 		</div>
-	</div>
-
-	<div class="anh3">
-		<img src="images/diadiem2.PNG" alt="Hội An 2">
-	</div>
-	<div class="anh4">
-		<img src="images/diadiem3.PNG" alt="Hội An 3">
 	</div>
 
 	<!-- Thanh điều hướng -->
