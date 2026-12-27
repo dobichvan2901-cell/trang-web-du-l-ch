@@ -99,6 +99,94 @@
                 width: 100%;
             }
         }
+        *, *::before, *::after {
+              box-sizing: border-box;
+        }
+        .muc-title {
+              font-size: 28px;
+              color: #5e1f02;
+              margin: 28px 0 12px;
+        }
+        .muc-title.sub-title {
+            font-size: 26px
+        }
+        .muc-box {
+             display: flex;
+             align-items: center;
+             gap: 24px;
+             background-color: #ffffff;
+             border: 1px solid #e0e0e0;
+             border-radius: 16px;
+             padding: 24px;
+             box-sizing: border-box;
+             margin: 16px 0;
+             width: 100%;
+        }
+
+        .muc-box img {
+             width: 42%;
+             max-width: 400px;
+             height: auto;
+             border-radius: 12px;
+             object-fit: cover;
+             flex-shrink: 0;
+             display: block;
+        }
+
+        .muc-box p {
+             margin: 0;
+             font-size: 20px;
+             line-height: 1.6;
+             flex: 1 1 0;
+             min-width: 0;
+             display: block;
+        }
+        .muc-text {
+            flex: 1 1 0;
+             min-width: 0;
+            font-size: 21px;
+            line-height: 1.6;
+        }
+
+        .muc-text p {
+             margin: 0 0 20px 0;
+        }
+
+        
+
+        .muc-text ul {
+              margin: 0 0 20px 0;
+              padding-left: 22px;
+        }
+
+        .toc-list {
+           font-size: 22px;
+           line-height: 1.75;
+            padding-left: 28px;
+        }
+
+        .toc-list ul {
+             font-size: 20px;
+             line-height: 1.7;
+             margin-top: 4px;
+        }
+
+        .toc-list a {
+             color: inherit;
+             text-decoration: none;
+        }
+
+       @media (max-width: 768px) {
+          .muc-box {
+              flex-direction: column;
+              padding: 18px;
+          }
+
+  .      muc-box img {
+              width: 100%;
+              max-width: 100%;
+        }
+      }
     </style>
 </head>
 <body>
@@ -139,22 +227,22 @@
         </div> 
 
     <h2 id="muc1-1" style="font-size: 26px; color: #5e1f02;">1.1 Sự giao thoa của các nền văn hóa cổ </h2>
-         <div style="display:flex;align-items:center;gap:24px;background:#fff;border-radius:16px;padding:24px;margin:20px 0">
-               <div style="flex:1;font-size:21px;line-height:1.6">
-                     <p style="margin:0 0 20px 0">Nằm ở trung tâm miền Trung, với sự phát triển lâu đời, văn hóa Hội An là bức tranh thu nhỏ của 3 nền văn hóa cổ từng hiện diện nơi đây. Đó là:</p>
-                    <ul style="margin:0 0 20px 0;padding-left:22px">
+         <div class="muc-box"
+               <div class="muc-text">
+                     <p >Nằm ở trung tâm miền Trung, với sự phát triển lâu đời, văn hóa Hội An là bức tranh thu nhỏ của 3 nền văn hóa cổ từng hiện diện nơi đây. Đó là:</p>
+                    <ul>
                          <li><strong>Văn hóa Sa Huỳnh</strong></li>
                     </ul>
-                    <p style="margin:0">Dải đất miền Trung là nơi khởi nguồn của văn hóa Sa Huỳnh, hình thành vào khoảng năm 1000 TCN. Tại Hội An, các nhà khảo cổ đã tìm thấy nhiều di vật chứng minh ở đây từ rất sớm đã có cư dân sinh sống, tạo nên nền văn hóa Sa Huỳnh rực rỡ. Ở các điểm di trú và di tích mộ táng như Hậu Xá, Thanh Chiêm, An Bang, Xuân Lâm, Trảng Sỏi, Đồng Nà,... đã tìm thấy nhiều loại hình mộ chum, công cụ sản xuất sinh hoạt, đồ trang sức,... với niên đại trên dưới 2000 năm (thời kỳ hậu kỳ Sa Huỳnh). Tại di chỉ Bãi Ông (Cù Lao Chàm) đã phát hiện các di vật có niên đại hơn 3000 năm (thời tiền sử Sa Huỳnh). Ngày nay, văn hóa Sa Huỳnh không còn hiện hữu nhiều ở phố Hội. Nếu muốn tìm hiểu về một nền văn hóa rực rỡ nay đã lụi tàn, du khách có thể ghé thăm bảo tàng văn hóa Sa Huỳnh Hội An.</p>
+                    <p >Dải đất miền Trung là nơi khởi nguồn của văn hóa Sa Huỳnh, hình thành vào khoảng năm 1000 TCN. Tại Hội An, các nhà khảo cổ đã tìm thấy nhiều di vật chứng minh ở đây từ rất sớm đã có cư dân sinh sống, tạo nên nền văn hóa Sa Huỳnh rực rỡ. Ở các điểm di trú và di tích mộ táng như Hậu Xá, Thanh Chiêm, An Bang, Xuân Lâm, Trảng Sỏi, Đồng Nà,... đã tìm thấy nhiều loại hình mộ chum, công cụ sản xuất sinh hoạt, đồ trang sức,... với niên đại trên dưới 2000 năm (thời kỳ hậu kỳ Sa Huỳnh). Tại di chỉ Bãi Ông (Cù Lao Chàm) đã phát hiện các di vật có niên đại hơn 3000 năm (thời tiền sử Sa Huỳnh). Ngày nay, văn hóa Sa Huỳnh không còn hiện hữu nhiều ở phố Hội. Nếu muốn tìm hiểu về một nền văn hóa rực rỡ nay đã lụi tàn, du khách có thể ghé thăm bảo tàng văn hóa Sa Huỳnh Hội An.</p>
                 </div>
             <img src="images/khamphavh1.png" alt="Văn hóa Hội An" style="width:36%;border-radius:12px;flex-shrink:0">
     </div>
 
     
-    <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+    <div class="muc-box">
           <img src="images/khamphavh2.png" alt="Lồng đèn Hội An" style="width: 42%; max-width: 400px; height: auto; border-radius: 12px; object-fit: cover; flex-shrink: 0;">
-          <div style="flex:1;font-size:21px;line-height:1.7">
-             <ul style="margin:0 0 12px 0;padding-left:26px">
+          <div class="muc-text">
+             <ul >
                  <li><strong>Văn hóa Champa</strong></li>
              </ul>
              <p style="margin:0">
@@ -164,12 +252,12 @@
     </div>
     
     
-    <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
-          <div style="flex:1;font-size:21px;line-height:1.7">
-             <ul style="margin:0 0 12px 0;padding-left:26px">
+    <div class="muc-box">
+          <div class="muc-text">
+             <ul >
                  <li><strong>Văn hóa Đại Việt</strong></li>
              </ul>
-             <p style="margin:0">
+             <p >
                 Cái tên Hội An được “khai sinh” khi nhà nước Đại Việt tiếp quản vùng đất này. Minh chứng rõ nét nhất cho sự ảnh hưởng của nền văn hóa Đại Việt tại Hội An chính là những làng nghề truyền thống, những nhà cổ mang kiến trúc Việt cổ, lối sống sinh hoạt còn lưu giữ tới ngày nay,... 
             Kể từ thời Đại Việt cho tới các vương triều sau này, Hội An đã phát triển tới giai đoạn hoàng kim trước khi chịu sự lụi tàn vì chiến tranh. Nếu có dịp tham quan Hội An, bạn hãy ghé qua những công trình kiến trúc, bảo tàng lịch sử văn hóa Hội An - nơi ghi lại thời kỳ huy hoàng của Hội An xưa kia.</p>
           </div>
@@ -179,13 +267,13 @@
 
 
     <h2 id="muc1-2" style="font-size: 26px; color: #5e1f02;">1.2 Sự giao thoa văn hóa phương Đông </h2>
-         <div style="display:flex;align-items:center;gap:24px;background:#fff;border-radius:16px;padding:24px;margin:20px 0">
-               <div style="flex:1;font-size:21px;line-height:1.6">
-                     <p style="margin:0 0 20px 0">Đánh giá về văn hóa Hội An, người ta hay có câu “1 bước chân qua 3 nền văn hóa”. Câu nói ấy để chỉ: Đặt chân đến Hội An tức là bạn sẽ được trải nghiệm 3 nền văn hóa phương Đông gồm: </p>
-                    <ul style="margin:0 0 20px 0;padding-left:20px">
+         <div class="muc-box">
+               <div class="muc-text">
+                     <p >Đánh giá về văn hóa Hội An, người ta hay có câu “1 bước chân qua 3 nền văn hóa”. Câu nói ấy để chỉ: Đặt chân đến Hội An tức là bạn sẽ được trải nghiệm 3 nền văn hóa phương Đông gồm: </p>
+                    <ul >
                          <li><strong>Văn hóa Trung Hoa </strong></li>
                     </ul>
-                    <p style="margin:0">
+                    <p >
                         Người Phúc Kiến (Trung Quốc) là những thương nhân có mặt ở Hội An sớm nhất. Việc các thương nhân người Hoa theo thuyền sang Hội An buôn bán ngày càng đông khiến vùng đất này chịu ảnh hưởng của văn hóa Trung Hoa như một lẽ tất yếu. Kiến trúc và ẩm thực Hội An chính là 2 phương diện chịu nhiều ảnh hưởng nhất của văn hóa Trung Hoa.
                         Về kiến trúc, đến nay Hội An vẫn còn lưu giữ nhiều công trình hội quán của người Hoa như: Hội quán Phúc Kiến, hội quán Triều Châu, hội quán Quảng Đông,... Về ẩm thực, văn hóa Hội An chịu ảnh hưởng của văn hóa Trung Hoa rõ nhất qua món cao lầu (theo phong cách mì của Trung Quốc, cái tên do người Hoa đặt).
                     </p>
@@ -194,25 +282,25 @@
     </div>
 
 
-    <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+    <div class="muc-box">
           <img src="images/khamphavh5.png" alt="Lồng đèn Hội An" style="width: 42%; max-width: 400px; height: auto; border-radius: 12px; object-fit: cover; flex-shrink: 0;">
-          <div style="flex:1;font-size:21px;line-height:1.7">
-             <ul style="margin:0 0 12px 0;padding-left:26px">
+          <div class="muc-text">
+             <ul >
                  <li><strong>Văn hóa Nhật Bản</strong></li>
              </ul>
-             <p style="margin:0">
+             <p >
                 Những thương nhân Nhật Bản cũng sớm đặt chân tới Hội An (từ cuối thế kỷ 16). Một biểu tượng thể hiện rõ nét văn hóa Nhật Bản vẫn còn lưu giữ ở phố Hội chính là chùa Cầu (còn được gọi là chùa Nhật Bản). Để hiểu rõ hơn về văn hóa Nhật Bản tại Hội An, du khách có thể ghé thăm chùa Cầu và 3 ngôi mộ của 3 thương nhân Nhật Bản.</p>
           </div>
     </div>
    
 
 
-     <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
-          <div style="flex:1;font-size:21px;line-height:1.7">
-             <ul style="margin:0 0 12px 0;padding-left:26px">
+     <div class="muc-box">
+          <div class="muc-text">
+             <ul>
                  <li><strong>Văn hóa Đại Việt</strong></li>
              </ul>
-             <p style="margin:0">
+             <p >
                Văn hóa Việt ở Hội An thể hiện qua kiến trúc và lối sống của người dân địa phương. Con người Hội An đều thân thiện, dễ mến lại cần cù, chăm chỉ. 
                Ngoài 3 nền văn hóa kể trên, Hội An còn “rộng lòng” tiếp nhận những luồng văn hóa phương Tây từ Hà Lan, Tây Ban Nha,... và văn hóa phương Đông từ Ba Tư, Ấn Độ,... </p>
           </div>
@@ -221,9 +309,9 @@
 
 
     <h2 id="muc2" style="font-size: 28px; color: #5e1f02;">2.  Khám phá nét đẹp trong văn hóa tín ngưỡng</h2>
-        <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <div class="muc-box">
              <img src="images/khamphavh6.png" alt="Lồng đèn Hội An" style="width: 42%; max-width: 400px; height: auto; border-radius: 12px; object-fit: cover; flex-shrink: 0;">
-             <p style="margin: 0; font-size: 20px; line-height: 1.6; flex: 1;">
+             <p >
                Bên cạnh di sản văn hóa phố cổ Hội An, không thể không nhắc tới văn hóa tín ngưỡng tại đây. Ở Hội An, bên cạnh tục thờ cúng gia tiên, người dân còn có tục thờ Ngũ tự gia đường. Theo quan niệm của người dân địa phương, nước có vua, nhà có chủ, thần chủ nhà chính là Ngũ tự gia đường. Phần đông cho rằng Ngũ tự gia đường là 5 vị thần trông coi, cai quản, sắp đặt vận mệnh cho 1 gia đình gồm: Thần Bếp, thần Cổng, thần Giếng, Tiên sư bổn mạng và Cửu thiên huyền. Khám thờ Ngũ tự gia đường theo văn hóa Hội An sẽ được đặt trang trọng ngay giữa nhà, trên bàn thờ gia tiên. <br>
                Về tôn giáo, văn hóa Hội An tồn tại nhiều tôn giáo khác nhau: Phật giáo, Tin Lành, Cao Đài, Công giáo Roma,... nhưng Phật giáo vẫn chiếm đa số. Nhiều gia đình ở Hội An tuy không theo Phật giáo nhưng vẫn thờ Phật và ăn chay. Trong mỗi căn nhà, khám thờ Phật được đặt ở nơi trang nghiêm, thanh tịnh và thường cao hơn bàn thờ gia tiên 1 bậc. <br>
                Một điểm khác biệt nữa trong tín ngưỡng Hội An chính là tục thờ Quan Công. Miếu thờ Quan Công được xây dựng ở trung tâm phố cổ, trở thành trung tâm tín ngưỡng thiêng liêng, quanh năm hương khói. Các gia đình Hội An từ xưa đã có quan niệm thờ Quan Công như thờ 1 vị thần hộ mệnh, bảo hộ cho sự bình an của cả gia đình. <br>
@@ -232,7 +320,7 @@
 
 
     <h2 id="muc3" style="font-size: 28px; color: #5e1f02;">3.  Văn hóa ẩm thực Hội An đa màu sắc</h2>
-        <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <div class="muc-box">
              <p style="margin: 0; font-size: 20px; line-height: 1.6; flex: 1;">
                 Với vị trí vùng cửa sông, ven biển, nơi tụ hội về kinh tế, văn hóa trong nhiều thế kỷ, Hội An có một nền ẩm thực đa dạng với những sắc thái riêng biệt. Trong bữa ăn hằng ngày của người dân Hội An, thủy hải sản luôn chiếm phần lớn. Ngoài chợ, số lượng tôm, cua, cá cũng được tiêu thụ gấp đôi lượng thịt. <br>
                  Ngày nay, văn hóa Hội An vẫn giữ một số thói quen, tập quán ẩm thực của người Hoa. Vào những dịp lễ tết, hôn hỉ, họ thường nấu các món ăn đặc sắc như cơm Dương Châu, bún xào Phước Kiến, kim tiền kê,... để cùng thưởng thức, nhớ lại nguồn gốc dân tộc.<br>
@@ -245,7 +333,7 @@
      
 
     <h2 id="muc4" style="font-size: 28px; color: #5e1f02;">4. Văn hóa Hội An: Âm nhạc, trò chơi dân gian, diễn xướng</h2>
-        <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <div class="muc-box">
              <img src="images/khamphavh8.png" alt="Lồng đèn Hội An" style="width: 42%; max-width: 400px; height: auto; border-radius: 12px; object-fit: cover; flex-shrink: 0;">
              <p style="margin: 0; font-size: 19px; line-height: 1.6; flex: 1;">
                Nét đẹp văn hóa Hội An còn nằm ở âm nhạc, trò chơi dân gian và các hình thức diễn xướng. Kết tinh từ quá trình lao động của cư dân địa phương, đến nay, các hình thức diễn xướng (hò khoan, hò kéo neo, hát bả trạo, hò giựt chì, các điệu lý, vè, hát tuồng, hô thai, hô bài chòi,...) vẫn được gìn giữ, là một phần quan trọng của đời sống tinh thần nơi đây.<br>
@@ -254,7 +342,7 @@
 
 
     <h2 id="muc5" style="font-size: 28px; color: #5e1f02;">5. Văn hóa Hội An qua các lễ hội truyền thống</h2>
-        <div style="display: flex; align-items: center; gap: 24px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 16px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+        <div class="muc-box">
              <p style="margin: 0; font-size: 19px; line-height: 1.6; flex: 1;">
                Hội An hiện còn gìn giữ nhiều loại hình lễ hội truyền thống như: Lễ hội tưởng niệm các vị tổ sư ngành nghề, lễ hội kính ngưỡng thành hoàng làng, lễ hội tín ngưỡng tôn giáo, lễ hội kỷ niệm các bậc thánh nhân,... Mỗi năm, thường vào dịp đầu xuân, các làng lại mở lễ hội để tưởng nhớ công lao của các vị thánh nhân, các vị tiên hiền,... <br>
                Vào dịp rằm tháng giêng và rằm tháng bảy hằng năm, người dân Hội An còn tổ chức lễ hội Long Chu tại các đình làng. Dịp tổ chức lễ hội là thời điểm chuyển mùa mưa sang mùa khô và ngược lại - thời gian dịch bệnh thường xảy ra. Lễ hội Long Chu (thuyền làm theo hình rồng) mang ước vọng bình an, ấm no của người dân xứ Hội. <br>
